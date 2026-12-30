@@ -68,7 +68,7 @@ Get the latest version from `https://pub.dev/packages/appium_flutter_server/inst
    ```
    If you are in need to configure certain prerequists before the testing app is loaded, you can try the following code:
    ```dart
-   import 'package:appium_testing_app/main.dart'; as app;
+   import 'package:appium_testing_app/main.dart' as app;
    void main() {
      initializeTest(
        callback: (WidgetTester tester) async {
